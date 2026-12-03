@@ -51,6 +51,7 @@ This repository is a personal collection of websites covering **Technology, Deve
 * Documentation
 * Practice platforms
 * Technical learning resources
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) — Free interactive physics bridge-building simulation across 60 railway levels with live compression/tension stress colours and slow-motion failure replays.
 
 ### 🎨 Design & Creativity
 
@@ -75,6 +76,7 @@ This repository is a personal collection of websites covering **Technology, Deve
 * Interesting projects
 * Internet discoveries
 * Websites worth sharing
+- [Ant Games](https://antgames.ai/) — Free, no pay to win, no sign-up original browser games playable on desktop and mobile, including [Warship Workshop](https://antgames.ai/play/warship-workshop/#play), [Scarecrow Smasher](https://antgames.ai/play/scarecrow-smasher/), and [Star Against the Dark](https://antgames.ai/play/star-against-the-dark/).
 
 ---
 
@@ -146,3 +148,4 @@ New websites and resources will be added regularly.
 > 💡 **Discover. Explore. Learn. Build.**
 
 ⭐ If you find this collection useful, consider giving the repository a **star**!
+
